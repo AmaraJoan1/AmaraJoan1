@@ -49,5 +49,5 @@ I enjoy building practical cybersecurity project that demonstrates real-world sk
         
            ### Contact
            Email: amarachiobinnac@gmail.com
-           LinkedIn: Https://LinkedIn.com/in/Amarachi Obinna-Christopher Joan 
+           LinkedIn: https://www.linkedin.com/in/amarachi-obinna-christopher-20367b352?utm_source=share_via&utm_content=profile&utm_medium=member_android
   
